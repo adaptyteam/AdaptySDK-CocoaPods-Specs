@@ -1,0 +1,34 @@
+{
+  "name": "AdaptyLottie",
+  "version": "4.10.0-SNAPSHOT.1",
+  "summary": "Lottie animations in Adapty flows.",
+  "description": "An addon for AdaptyUI that renders the adapty.lottie element of a flow with lottie-ios.",
+  "homepage": "https://adapty.io/",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Adapty": "contact@adapty.io"
+  },
+  "source": {
+    "git": "https://github.com/adaptyteam/AdaptySDK-Addon-Lottie.git",
+    "commit": "d38f7afed9c35b6d32b9acf5e9dc69ba1c5da9b0"
+  },
+  "documentation_url": "https://docs.adapty.io",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "swift_versions": "6.0",
+  "source_files": "ios/Sources/**/*.swift",
+  "dependencies": {
+    "AdaptyUIBuilder": [
+      "4.10.0-SNAPSHOT.1"
+    ],
+    "lottie-ios": [
+      ">= 4.5.0",
+      "< 5.0"
+    ]
+  },
+  "swift_version": "6.0"
+}
