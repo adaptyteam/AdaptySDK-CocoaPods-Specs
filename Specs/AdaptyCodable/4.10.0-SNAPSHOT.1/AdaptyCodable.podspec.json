@@ -1,0 +1,35 @@
+{
+  "name": "AdaptyCodable",
+  "version": "4.10.0-SNAPSHOT.1",
+  "summary": "Codable helpers used by the Adapty SDK.",
+  "description": "Codable utilities and simdjson-backed JSON extraction used by Adapty and AdaptyUIBuilder.",
+  "homepage": "https://adapty.io/",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Adapty": "contact@adapty.io"
+  },
+  "source": {
+    "git": "https://github.com/adaptyteam/AdaptySDK-iOS.git",
+    "commit": "5e422ccef7af8f0118ca2a8f0d5146a525b5cad9"
+  },
+  "documentation_url": "https://docs.adapty.io",
+  "platforms": {
+    "ios": "15.0",
+    "osx": "12.0"
+  },
+  "swift_versions": "6.0",
+  "source_files": "Sources.Codable/*.swift",
+  "dependencies": {
+    "AdaptyCSimdjson": [
+      "4.10.0-SNAPSHOT.1"
+    ]
+  },
+  "pod_target_xcconfig": {
+    "DEFINES_MODULE": "YES",
+    "OTHER_SWIFT_FLAGS": "-package-name io.adapty.sdk"
+  },
+  "swift_version": "6.0"
+}
